@@ -16,3 +16,9 @@ standalone runnable suite.
 - `issue-133-mobile-cart/` — participant on a phone has no way to open
   the cart. Tracker row: Tuesday Spanish / Nayade Zubiarre, 2026-11-10.
   Issue: https://github.com/ryanparrish/basketful_app/issues/133
+
+- `issue-163-resync-404/` — staff Resync on a program pause 404s in
+  production while sibling actions work; tests prove the endpoint is fine
+  on main, so the deployed backend build diverges from main. Tracker row:
+  Internal, 2026-12-07. Issue:
+  https://github.com/ryanparrish/basketful_app/issues/163
