@@ -1,5 +1,19 @@
 # Issue #163 — Program pause Resync 404s in production
 
+> **CORRECTION (Dec 7, 2026): the conclusion below was wrong.** The tests in
+> this folder ran against a local clone a week behind origin/main. Commit
+> 0625520 (Nov 26, 2026, PR #159 for #141) deliberately REMOVED the resync
+> endpoint and the frontend Resync button and retired the stored voucher
+> pause flag in favor of the live multiplier. Production's backend is
+> current; its 404 is correct behavior. The actual defect is version skew:
+> the deployed staff frontend is pre-refactor, so it still shows the button
+> and still reads the retired stored flag for the Vouchers display. Fix:
+> deploy the current staff frontend image. Issue #163 was closed as not
+> planned with a correction comment. The original text is kept below as the
+> record of the investigation, superseded by this note.
+
+# Issue #163 — Program pause Resync 404s in production
+
 Tracker row: Internal, 2026-12-07 (staff hit it live: Liz, pause #15, a
 multiplier-3 "triple" pause).
 Issue: https://github.com/ryanparrish/basketful_app/issues/163
