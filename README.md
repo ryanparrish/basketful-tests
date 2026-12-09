@@ -22,3 +22,10 @@ standalone runnable suite.
   on main, so the deployed backend build diverges from main. Tracker row:
   Internal, 2026-12-07. Issue:
   https://github.com/ryanparrish/basketful_app/issues/163
+
+- `issue-164-429-loop/` — a participant client received 181×429 on
+  program-config/current/ in ~10s; tests against the real client code
+  eliminate the poll, the 401 interceptor, and the login mount fetch as
+  single-tab causes, so the burst's repeating context sits outside one
+  tab. Issue:
+  https://github.com/ryanparrish/basketful_app/issues/164
